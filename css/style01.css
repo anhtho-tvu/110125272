@@ -1,0 +1,109 @@
+/* ===== BODY ===== */
+body{
+    background: linear-gradient(135deg,#fff5f9,#fce7f3);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* ===== KHUNG FORM ===== */
+.container{
+    width: 450px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(236,72,153,0.2);
+    border: 2px solid #fbcfe8;
+}
+
+/* ===== TIÊU ĐỀ ===== */
+h2{
+    text-align: center;
+    color: #db2777;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* ===== LABEL ===== */
+label{
+    color: #9d174d;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* ===== INPUT ===== */
+input[type="text"],
+input[type="email"],
+input[type="password"]{
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 2px solid #f9a8d4;
+    border-radius: 12px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background: #fff7fb;
+    color: #831843;
+}
+
+/* Khi click vào ô nhập */
+input:focus{
+    outline: none;
+    border-color: #ec4899;
+    box-shadow: 0 0 10px rgba(236,72,153,0.3);
+}
+
+/* Placeholder */
+input::placeholder{
+    color: #d946ef;
+}
+
+/* ===== NÚT ===== */
+.button{
+    background: linear-gradient(
+        135deg,
+        #ec4899,
+        #f9a8d4
+    );
+
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px 5px;
+    transition: 0.3s;
+}
+
+/* Hover */
+.button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(236,72,153,0.3);
+}
+
+/* Căn giữa nút */
+.container{
+    text-align: center;
+}
+
+.container label{
+    display: block;
+    text-align: left;
+}
+
+/* Responsive */
+@media(max-width:600px){
+    .container{
+        width: 90%;
+        padding: 20px;
+    }
+
+    h2{
+        font-size: 22px;
+    }
+}
