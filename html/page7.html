@@ -1,8 +1,31 @@
 <!DOCTYPE html>
-<html lang ="vi">
-        <head> 
-             <tile> Thiết kế form đăng nhập</tile>
-             <meta charset="utf-8"> 
-             <link rel="stylesheet" href="../css/style01.css">
+<html lang = "vi">
+        <head>
+                <title> Đăng Nhập </title>
+                <meta charset = "utf-8">
+				<link href = "../css/style01.css" rel ="stylesheet">
         </head>
-</html>
+        <body>
+             <div class ="container">
+			 
+				<form id ="frmLogin">
+					<h2 id = "title"> Form Login </h2>
+					<div class = "form-group">
+						<label for = "txtUsername"> Username:</label>
+						<input class "form-controls" type = "text" id = "txtUsername" name ="txtUsername">
+					</div>
+					<div class = "form-group">
+						<label for = "txtPassword"> Password:</label>
+						<input  class "form-controls" type = "Password" id = "txtPassword" name ="txtPassword">
+					</div>
+					<input class "button" type = "submit" name = "sbLogin" id = "sbLogin" value = "Login">
+					<input class "button" type = "reset" name = "rsCancel" id ="rsCancel" value ="Cancel">
+					
+					<p class="switch-form">
+                                            Bạn chưa có tài khoản? <a href="page3.html">Đăng ký ngay</a>
+                                        </p>
+				</form>
+			 </div>		
+					
+ </body>
+ </html>
