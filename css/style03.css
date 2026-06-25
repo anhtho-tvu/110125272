@@ -1,120 +1,72 @@
-/* STYLE 03 - Modern Article */
-
-.article-content {
-    max-width: 850px;
-    margin: 40px auto;
-    padding: 30px;
-    background: #ffffff;
-    border-radius: 16px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-    font-family: "Segoe UI", Arial, sans-serif;
-    line-height: 1.8;
-    color: #333;
+/* 1. CĂN GIỮA TOÀN MÀN HÌNH */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    display: flex;
+    flex-direction: column; /* Xếp các thành phần theo chiều dọc */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
 
-/* Tiêu đề */
-.article-content h1 {
-    font-size: 2.4rem;
-    color: #1e293b;
+/* 2. TIÊU ĐỀ */
+h2 {
+    color: #2c3e50;
     margin-bottom: 20px;
-    font-weight: 700;
 }
 
-.article-content h2 {
-    font-size: 1.8rem;
-    color: #2563eb;
-    margin-top: 35px;
-    margin-bottom: 15px;
-    border-left: 5px solid #2563eb;
-    padding-left: 12px;
+/* 3. ÉP NHÃN (LABEL) VÀ Ô NHẬP TỰ ĐỘNG XUỐNG DÒNG */
+label {
+    display: block; /* Ép chữ "Chiều dài/rộng" đứng riêng một dòng */
+    width: 260px;   /* Bằng với chiều rộng của ô nhập */
+    text-align: left; /* Căn lề trái cho chữ */
+    font-weight: bold;
+    color: #34495e;
+    margin-top: 10px;
 }
 
-.article-content h3 {
-    font-size: 1.4rem;
-    color: #0f172a;
-    margin-top: 25px;
-}
-
-/* Đoạn văn */
-.article-content p {
-    margin-bottom: 18px;
-    text-align: justify;
-}
-
-/* Danh sách */
-.article-content ul,
-.article-content ol {
-    margin: 20px 0;
-    padding-left: 25px;
-}
-
-.article-content li {
+input[type="number"] {
+    display: block; /* Ép ô nhập xuống dòng */
+    width: 260px;
+    padding: 10px;
+    margin-top: 5px;
     margin-bottom: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
 }
 
-/* Hình ảnh */
-.article-content img {
-    width: 100%;
-    border-radius: 12px;
-    margin: 20px 0;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+/* Hiệu ứng khi click vào ô nhập */
+input[type="number"]:focus {
+    border-color: #3498db;
+    outline: none;
 }
 
-/* Blockquote */
-.article-content blockquote {
-    border-left: 5px solid #2563eb;
-    background: #f8fafc;
-    padding: 15px 20px;
-    margin: 25px 0;
-    font-style: italic;
-    color: #475569;
-}
-
-/* Bảng */
-.article-content table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 25px 0;
-}
-
-.article-content table th {
-    background: #2563eb;
+/* 4. ÉP NÚT BẤM XUỐNG DÒNG */
+button {
+    display: block; /* Ép nút bấm xuống dòng */
+    width: 260px;
+    padding: 12px;
+    background-color: #3498db;
     color: white;
-    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.2s;
 }
 
-.article-content table td {
-    border: 1px solid #ddd;
-    padding: 12px;
+button:hover {
+    background-color: #2980b9;
 }
 
-.article-content table tr:nth-child(even) {
-    background: #f8fafc;
-}
-
-/* Link */
-.article-content a {
-    color: #2563eb;
-    text-decoration: none;
-    font-weight: 600;
-}
-
-.article-content a:hover {
-    text-decoration: underline;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-    .article-content {
-        padding: 20px;
-        margin: 15px;
-    }
-
-    .article-content h1 {
-        font-size: 2rem;
-    }
-
-    .article-content h2 {
-        font-size: 1.5rem;
-    }
+/* 5. KẾT QUẢ ĐỒNG BỘ CHÍNH GIỮA */
+h3 {
+    margin-top: 25px;
+    color: #27ae60;
+    font-size: 22px;
 }

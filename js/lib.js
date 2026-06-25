@@ -46,3 +46,22 @@ function addItem(name, price, description, link, image)
     document.getElementById("container-product-list")
             .appendChild(item);
 }
+function inBCC(n) {
+    // Chuyển đổi giá trị nhập vào thành số nguyên
+    let so = parseInt(n);
+    let ketQua = "";
+
+    // Kiểm tra tính hợp lệ của dữ liệu nhập vào
+    if (isNaN(so) || so < 1 || so > 10) {
+        document.getElementById("result").innerHTML = "Vui lòng nhập một số hợp lệ từ 1 đến 10!";
+        return;
+    }
+
+    // Dùng vòng lặp for để sinh ra 10 dòng của bảng cửu chương
+    for (let i = 1; i <= 10; i++) {
+        ketQua += `${so} x ${i} = ${so * i}<br>`;
+    }
+
+    // In toàn bộ kết quả chuỗi ra thẻ div có id="result"
+    document.getElementById("result").innerHTML = ketQua;
+}

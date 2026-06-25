@@ -1,26 +1,17 @@
 <!DOCTYPE html>
 <html lang="vi">
-     <head> 
-           <title> TÍNH DIỆN TÍCH HÌNH CHỮ NHẬT </title>
-           <meta charset = "utf-8">
-		   		  <link rel="stylesheet" href="../css/style01.css">
-     </head> 
-     <body>
-           <script> 
-            let d = Number(promt("Nhập vào chiều dài: ));
-            
-            do{ 
-               let  r = Nember(prompt("Nhập vào chiều rộng: "));
-            }while(r>d);
-            if(r==d)
-            {
-               alert('TRƯỜNG HỢP ĐẶC BIỆT: Diện tích hình vuông là ${d*r}' );
-            }
-            else 
-            { 
-              alert('Diện tích hình chữ nhật có chiều dài $(d) 
-          </script>
-     </body> 
-</html> 
-       
-  
+	<head>
+		<title>Nhập dữ liệu và hiển thị với prompt và alert</title>
+		<meta charset= "ulf-8">
+             <link rel="stylesheet" href="../css/style01.css">
+	</head>
+	<body>
+		<script>
+				let name = prompt (" TÊN CỦA BẠN LÀ GÌ HÃY CHO MÌNH BIẾT NHÉ ?");
+                let yob = Number (prompt (" NĂM SINH CỦA BẠN ? "));
+				alert("Xin Chào" + name + ", năm 2026 bạn đã "+ (2026 - yob) +"rồi đó");
+                //alert(`Xin Chào ${name} , năm 2026 bạn đã ${(2026 - yob)} rồi đó');
+		</script>
+	</body>
+	
+</html>

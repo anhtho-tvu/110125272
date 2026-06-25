@@ -1,20 +1,35 @@
 <!DOCTYPE html>
 <html lang="vi">
-     <head> 
-           <title> NHẬP DỮ LIỆU VÀ HIỂN THỊ VỚI PROMPT VÀ ALERT </title> 
-           <meta charset = "utf-8">
-		   		  <link rel="stylesheet" href="../css/style01.css">
-     </head> 
-     <body>
-           
-			<script> 
-				 let name = prompt("Nhập vào tên của bạn") 
-				 let yob = Number (prompt ("Nhập vào năm sinh của bạn:"));
-				 alert("Chào bạn "  + name + ",năm 2026 bạn đã "+ (2026-yob)+ " rồi đó.") 
+<head>
+    <meta charset="UTF-8">
+    <title>Tính Diện Tích Hình Chữ Nhật</title>
+      <link rel="stylesheet" href="../css/style03.css">
+</head>
+<body>
+    <h2>Tính Diện Tích Hình Chữ Nhật</h2>
+    
+    <label>Chiều dài:</label>
+    <input type="number" id="dai" placeholder="Nhập chiều dài"><br><br>
+    
+    <label>Chiều rộng:</label>
+    <input type="number" id="rong" placeholder="Nhập chiều rộng"><br><br>
+    
+    <button onclick="tinhDienTich()">Tính Diện Tích</button>
+    
+    <h3 id="ketQua"></h3>
 
-			</script>
-		    
-		 
-     </body> 
-</html> 
-       
+    <script>
+        function tinhDienTich() {
+            let dai = parseFloat(document.getElementById("dai").value);
+            let rong = parseFloat(document.getElementById("rong").value);
+            
+            if (!isNaN(dai) && !isNaN(rong)) {
+                let dienTich = dai * rong;
+                document.getElementById("ketQua").innerHTML = "Diện tích: " + dienTich;
+            } else {
+                document.getElementById("ketQua").innerHTML = "Vui lòng nhập số hợp lệ!";
+            }
+        }
+    </script>
+</body>
+</html>
