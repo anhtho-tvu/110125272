@@ -4,7 +4,7 @@ const products = [
     {
         id:"1",
         name:"MATCHA LATTE",
-        price:30.000,
+        price:38.000,
         description:"Sự hòa quyện giữa bột matcha nguyên chất và sữa tươi, tạo nên hương vị thanh mát, thơm nhẹ và giàu dinh dưỡng",
         image:"../assets/image/matcha.jpg",
         link:"chi-tiet.html"
@@ -12,7 +12,7 @@ const products = [
     {
         id:"2",
         name:"TRÀ SỮA ",
-        price:30.000,
+        price:48.000,
         description:"Thức uống đặc trưng với hương vị trà sữa đậm đà, kết hợp cùng lớp kem béo mịn, mang đến cảm giác thơm ngon và dễ thưởng thức ",
         image:"../assets/image/trasua.jpg",
         link:"chi-tiet.html"
@@ -20,15 +20,15 @@ const products = [
     {
         id:"3",
         name:"BẠC XỈU ",
-        price:27.000,
+        price:35.000,
         description:"Thức uống nổi tiếng của Sài Gòn với nhiều sữa, ít cà phê, vị ngọt béo đặc trưng và hương thơm cà phê nhẹ nhàng  ",
-        image:"../assets/image/bs.jpg",
+        image:"../assets/image/bx.jpg",
         link:"chi-tiet.html"
     },
     {
         id:"4",
         name:"CAM ÉP ",
-        price:27.000,
+        price:35.000,
         description:"Nước cam tươi nguyên chất giàu vitamin C, vị chua ngọt tự nhiên giúp giải khát và tăng cường sức khỏe",
         image:"../assets/image/cam.jpg",
         link:"chi-tiet.html"
@@ -39,6 +39,30 @@ const products = [
         price:27.000,
         description:"Trà pha cùng đường theo công thức truyền thống, mang hương vị thanh mát, dễ uống và phù hợp cho mọi lứa tuổi",
         image:"../assets/image/traduong.jpg",
+        link:"chi-tiet.html"
+    },
+    {
+        id:"6",
+        name:"TRÀ VẢI HOA HỒNG",
+        price:38.000,
+        description:"Sự kết hợp tinh tế giữa vị ngọt dịu của vải và hương hoa hồng nhẹ nhàng. Thức uống mang lại cảm giác thanh mát, thơm dịu và rất dễ uống, phù hợp cho mọi độ tuổi.",
+        image:"../assets/image/tvhh.jpg",
+        link:"chi-tiet.html"
+    },
+     {
+        id:"7",
+        name:"SỮA DÂU SẤY THĂNG HOA",
+        price:48.000,
+        description:"Dâu tây sấy thăng hoa giữ trọn hương vị tự nhiên, hòa quyện cùng sữa béo mịn tạo nên thức uống thơm ngọt, tươi mới và đầy cuốn hút.",
+        image:"../assets/image/sd.jpg",
+        link:"chi-tiet.html"
+    },
+     {
+        id:"8",
+        name:"TRÀ LÀI ĐÁC THƠM ",
+        price:38.000,
+        description:"Trà lài thơm nhẹ kết hợp cùng đác giòn và hương thơm tự nhiên, mang đến cảm giác sảng khoái, thanh mát và cực kỳ dễ uống.",
+        image:"../assets/image/dt.jpg",
         link:"chi-tiet.html"
     },
     
@@ -109,7 +133,7 @@ function addItemV2(obj)
                         </div>
                         <div class="card-body bg-light product-info">
                             <h4 class="card-title">${obj.name}</h4>
-                            <h5 class="card-text">${obj.price}000 ₫</h5>
+                            <h5 class="card-text">${obj.price}000 đ</h5>
                             <p class="card-text">${obj.description}</p>
                             <a class="btn btn-info" href="${obj.link}?id=${obj.id}">Xem chi tiết</a>
                         </div>
